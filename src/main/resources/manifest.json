@@ -1,0 +1,12 @@
+{
+    "Group": "SSquadTeam",
+    "Name": "DoomMaps",
+    "Main": "com.github.ssquadteam.doommaps.DoomMapsPlugin",
+    "Version": "1.0.0",
+    "ServerVersion": "*",
+    "Description": "Play DOOM on the Hytale world map",
+    "Dependencies": {
+        "SSquadTeam:TaleLib": "*",
+        "SSquadTeam:VideoMaps": "*"
+    }
+}
